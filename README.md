@@ -6,7 +6,7 @@ A modern chat interface for AgentOS built with Next.js, Tailwind CSS, and TypeSc
 
 ## Features
 
-- 🔗 **AgentOS Integration**: Seamlessly connect to local and live AgentOS instances
+- 🔗 **AgentOS Integration**: Seamlessly connnect to local and live AgentOS instances
 - 💬 **Modern Chat Interface**: Clean design with real-time streaming support
 - 🧩 **Tool Calls Support**: Visualizes agent tool calls and their results
 - 🧠 **Reasoning Steps**: Displays agent reasoning process (when available)
